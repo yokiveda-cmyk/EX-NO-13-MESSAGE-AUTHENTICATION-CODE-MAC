@@ -57,7 +57,7 @@ return 0;
 ```
 
 ## Output:
-<img width="754" height="349" alt="image" src="https://github.com/user-attachments/assets/f23585f5-74b9-4683-80d4-24ef2234047f" />
+<img width="920" height="275" alt="Screenshot 2026-12-08 160334" src="https://github.com/user-attachments/assets/1611380d-4076-4198-9e99-1d9b9495146c" />
 
 
 ## Result:
